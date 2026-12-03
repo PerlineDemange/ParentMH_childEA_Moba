@@ -1,6 +1,6 @@
 # No effect of parental mental health on children’s academic achievement: a within-family study 
 
-Scripts used for the analyses of the upcoming manuscript "No effect of parental mental health on children’s academic achievement: a within-family study". 
+Scripts used for the analyses of the article Demange, P.A., Nivard, M.G., Torvik, F.A. et al. No evidence of parental mental health influencing children’s academic achievement: a within-family study. Eur Child Adolesc Psychiatry 35, 3427–3438 (2026). https://doi.org/10.1007/s00787-026-03100-9
 
 
 - 01_identify_siblings_children.R: identify siblings and children of siblings in the Norwegian registry 
